@@ -1,0 +1,40 @@
+body{
+    background-color: #fff8f0;
+}
+
+.spinner{
+    position: fixed;
+    inset: 0;
+    background-color: rgba(255,255,255,.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.post-card{
+    border: 2px dashed #f97316;
+    border-radius: 30px 0 30px 0;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 6px 15px rgba(0,0,0,.08);
+}
+
+.post-card .card-header{
+    background-color: #ea580c;
+    color: #fff;
+}
+
+.post-card .card-body{
+    color: #44403c;
+}
+
+.post-card .card-footer{
+    background-color: #ffedd5;
+}
+
+.card-header h3{
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
